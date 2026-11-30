@@ -1,8 +1,8 @@
 import { defineConfig } from 'vitepress'
 const hostname = 'https://oopbuyspreadsheet-withqc.com'
 const siteName = "Oopbuy Spreadsheet with QC"
-const siteTitle = "Oopbuy Spreadsheet with QC | How to Read QC Photos Before You Pay"
-const siteDescription = "A practical guide to reading Oopbuy QC photos: what to check on clothing, sneakers, bags and watches, when to ask for more photos, plus category shortcuts to start shopping."
+const siteTitle = "Oopbuy Spreadsheet With QC 2027: QC Photo Guide & Checklist"
+const siteDescription = "Oopbuy spreadsheet with a QC photo guide for 2027: what to check on clothing, sneakers, bags and watches, a printable checklist and category shortcuts to start shopping."
 
 // Canonical policy: root is "/", every other page has NO trailing slash
 // (matches cleanUrls output, sitemap entries and Cloudflare Pages serving).

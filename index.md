@@ -1,6 +1,6 @@
 ---
-title: "Oopbuy Spreadsheet with QC | How to Read QC Photos Before You Pay"
-description: "A practical guide to reading Oopbuy QC photos: what to check on clothing, sneakers, bags and watches, when to ask for more photos, plus category shortcuts to start shopping."
+title: "Oopbuy Spreadsheet With QC 2027: QC Photo Guide & Checklist"
+description: "Oopbuy spreadsheet with a QC photo guide for 2027: what to check on clothing, sneakers, bags and watches, a printable checklist and category shortcuts to start shopping."
 aside: false
 head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Can a QC photo prove an item is authentic?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. QC photos show condition, size and obvious defects. They cannot verify authenticity or brand authorization.\"}}, {\"@type\": \"Question\", \"name\": \"What if I spot a problem?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Look at the platform's current options for extra photos, exchange or return, and the time window for deciding. These rules and fees change, so read them on the destination before you pay.\"}}, {\"@type\": \"Question\", \"name\": \"Why does colour look different in QC photos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Warehouse lighting and camera settings differ from studio shots. Compare shade carefully, but do not expect an exact match.\"}}, {\"@type\": \"Question\", \"name\": \"Does this site take the QC photos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The platform's warehouse takes them. This site only explains how to read them.\"}}]}"]]
 ---

@@ -1,140 +1,56 @@
 ---
-title: Best Oopbuy Budget Spreadsheet 2026 | 2,500+ Affordable Finds with QC Photos
+title: "Oopbuy Spreadsheet with QC | How to Read QC Photos Before You Pay"
+description: "A practical guide to reading Oopbuy QC photos: what to check on clothing, sneakers, bags and watches, when to ask for more photos, plus category shortcuts to start shopping."
+aside: false
 ---
+<div class="qc-page">
+<header class="qc-hero">
+<p class="qc-mono">$ oopbuy --inspect --before-pay</p>
+<h1>Read the QC photo.<br/><span>Then</span> decide.</h1>
+<p class="qc-lead">A QC photo is your last chance to catch a problem before international shipping. This site teaches you what to look at, in what order, and what to ask for, then points you to Oopbuy shortcuts by category.</p>
+<div class="qc-cta"><a class="qc-btn" href="/qc-guide/">Read the QC guide →</a><a class="qc-btn ghost" href="/qc-checklist/">Open the checklist</a></div>
+</header>
 
-<div class="oopbuy-page">
-<div class="sticky-offer" role="note">
-<span>🎁 New User Bonus: Claim your 20% Shipping Discount + $500 Coupon Bundle before ordering</span>
-<a class="text-button" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy">Claim Now &amp; Browse Store →</a>
-</div>
-<section class="reference-hero">
-<p class="hero-count">OOPBUY SPREADSHEET · BUDGET FINDER</p>
-<h1>Oopbuy Budget Spreadsheet (2026 Updated)</h1>
-<p class="hero-subtitle">Over 2,500+ hand-picked budget finds with real warehouse QC photos &amp; live USD prices. Every link is tested, verified for value-for-money, and updated weekly to remove dead links.</p>
-<div class="status-row" aria-label="Directory status">
-<span class="status-chip"><i aria-hidden="true"></i> Live directory</span>
-<span class="status-chip">↗ Direct external links</span>
-<span class="status-chip">USD pricing · QC photos</span>
-</div>
-<div class="hero-actions">
-<a class="hero-action primary-action" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy">Sign Up &amp; Unlock Shipping Coupons →</a>
-<a class="hero-action secondary-action" href="#how-to-order">⚡ How to Order · 30s</a>
+<section class="qc-sec">
+<p class="qc-mono">// 01 — THE 5-SECOND SCAN</p>
+<h2>Five things to look at first</h2>
+<div class="qc-grid5">
+<div><b>1</b><h3>Shape</h3><p>Does the item lie flat and symmetrical, or does it twist and sag?</p></div>
+<div><b>2</b><h3>Stitching</h3><p>Straight, even lines with no loose threads or skipped stitches.</p></div>
+<div><b>3</b><h3>Print &amp; logo</h3><p>Sharp edges, centred placement, and the same position as the listing photo.</p></div>
+<div><b>4</b><h3>Colour</h3><p>Compare with the listing photo, remembering that warehouse lighting shifts colour.</p></div>
+<div><b>5</b><h3>Size</h3><p>Check the tag against the size you ordered, and any measuring tape in the photo.</p></div>
 </div>
 </section>
 
-<section id="quick-finder" class="finder-panel" aria-label="Search and quick actions">
-<div class="finder-heading">
-<p class="section-label">QUICK FINDER</p>
-<h2>Choose a clear shortcut</h2>
-</div>
-<div class="filter-row" aria-label="Budget shortcuts">
-<span class="filter-caption">Budget</span>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=all">All Prices</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=under-10">Under $10</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=under-20">Under $20</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=under-25">Under $25</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=under-30">Under $30</a>
-</div>
-<div class="filter-row" aria-label="Seasonal shortcuts">
-<span class="filter-caption">Season</span>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=hoodies&season=winter">Winter Hoodies</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=jackets&season=winter">Winter Jackets</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=tees&season=summer">Summer Tees</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=sneakers&season=summer">Summer Sneakers</a>
-</div>
-<div class="filter-row" aria-label="Category shortcuts">
-<span class="filter-caption">Category</span>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=sneakers&price=under-20">Budget Sneakers</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=hoodies">Hoodies</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=jackets">Jackets</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=bags">Bags</a>
+<section class="qc-sec">
+<p class="qc-mono">// 02 — PICK A CATEGORY</p>
+<h2>Guides by item type</h2>
+<div class="qc-cards">
+<a class="qc-card" href="/qc-guide/#clothing"><b>Clothing</b><span>Hoodies, tees, jackets</span></a>
+<a class="qc-card" href="/qc-guide/#sneakers"><b>Sneakers</b><span>Shape, sole, glue, insole</span></a>
+<a class="qc-card" href="/qc-guide/#bags"><b>Bags</b><span>Hardware, zips, panels</span></a>
+<a class="qc-card" href="/qc-guide/#watches"><b>Watches</b><span>Hands, dial, crown, strap</span></a>
 </div>
 </section>
 
-<section class="button-section">
-<p class="section-label">CATEGORY DIRECTORY</p>
-<h2>Browse Oopbuy finds by budget and category</h2>
-<p class="section-intro">Start with a price range or category to open the matching external view. Prices, availability, and product records can change at the destination.</p>
-<div class="category-list">
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-10"><span>01</span><strong>Under $10</strong><small>Lowest-budget finds</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-20"><span>02</span><strong>Under $20</strong><small>Everyday value picks</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=sneakers&amp;price=under-20"><span>03</span><strong>👟 Budget Sneakers</strong><small>Under $20 footwear</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=hoodies"><span>04</span><strong>👕 Hoodies &amp; Sweaters</strong><small>Open hoodie data</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=tees,shorts&amp;season=summer"><span>05</span><strong>👕 Tees &amp; Shorts</strong><small>Summer casualwear data</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=jackets&amp;season=winter"><span>06</span><strong>🧥 Winter Jackets</strong><small>Cold-weather outerwear</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;category=bags&amp;platform=oopbuy"><span>07</span><strong>🎒 Bags &amp; Accessories</strong><small>Open bags and accessories</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy"><span>08</span><strong>All Finds</strong><small>Open the complete data view</small><b>↗</b></a>
+<section class="qc-sec">
+<p class="qc-mono">// 03 — SHOP BY CATEGORY</p>
+<h2>Start from an Oopbuy view</h2>
+<p class="qc-note">These open the Oopbuy product directory with the filter applied. QC photos are shown by the platform after your warehouse receives an item, so there is no QC filter on this site. The directory does not hold QC data yet.</p>
+<div class="qc-links">
+<a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=sneakers">Sneakers ↗</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=hoodies">Hoodies ↗</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=tees">Tees ↗</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=jackets">Jackets ↗</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=bags">Bags ↗</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=watches">Watches ↗</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-20">Under $20 ↗</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-30">Under $30 ↗</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy">All finds ↗</a>
 </div>
 </section>
 
-<section class="content-section">
-<p class="section-label">BRAND DIRECTORY</p>
-<h2>Open a brand-filtered view</h2>
-<p class="section-intro">These buttons open external data views. Brand names are navigation labels only and do not imply authorization, authenticity, or endorsement.</p>
-<div class="brand-list">
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=nike">Nike</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=adidas">adidas</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=jordan">Jordan</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=amiri">AMIRI</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=burberry">Burberry</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=gucci">Gucci</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=prada">Prada</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=moncler">Moncler</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=stone-island">Stone Island</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=off-white">Off-White</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=louis-vuitton">Louis Vuitton</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=chrome-hearts">Chrome Hearts</a>
-</div>
+<section class="qc-sec">
+<p class="qc-mono">// 04 — FAQ</p>
+<h2>Common questions</h2>
+<details><summary>Can a QC photo prove an item is authentic?</summary><p>No. QC photos show condition, size and obvious defects. They cannot verify authenticity or brand authorization.</p></details>
+<details><summary>What if I spot a problem?</summary><p>Look at the platform's current options for extra photos, exchange or return, and the time window for deciding. These rules and fees change, so read them on the destination before you pay.</p></details>
+<details><summary>Why does colour look different in QC photos?</summary><p>Warehouse lighting and camera settings differ from studio shots. Compare shade carefully, but do not expect an exact match.</p></details>
+<details><summary>Does this site take the QC photos?</summary><p>No. The platform's warehouse takes them. This site only explains how to read them.</p></details>
 </section>
-
-<section id="how-to-order" class="content-section steps-section">
-<p class="section-label">HOW TO USE</p>
-<h2>How to order in three checks</h2>
-<div class="steps-list">
-<div class="step-item"><span>01</span><div><h3>Open a directory link</h3><p>Select a category, budget shortcut, or brand button to open the external data view.</p></div></div>
-<div class="step-item"><span>02</span><div><h3>Review the current record</h3><p>Check the destination page for the current link, size information, price, availability, and any available QC material.</p></div></div>
-<div class="step-item"><span>03</span><div><h3>Confirm before checkout</h3><p>Sign in and complete purchasing only on the linked third-party destination. Confirm shipping, fees, and policies there.</p></div></div>
-</div>
-<a class="wide-cta" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy">Open Oopbuy Data View ↗</a>
-</section>
-
-<section class="empty-state content-section">
-<p class="section-label">NO MATCH?</p>
-<h2>No exact match found?</h2>
-<p>No exact matches are shown here for a search term. Try a broader keyword, open Trending or All Finds, and verify the current external records.</p>
-<div class="empty-actions"><a class="text-button" href="#quick-finder">Reset filters</a><a class="text-button" href="https://discord.com/">Request an item ↗</a></div>
-</section>
-
-<section class="content-section guide-section">
-<p class="section-label">BUDGET BUYING GUIDE</p>
-<h2>How to shop smarter with an Oopbuy budget spreadsheet</h2>
-<p>Finding a low product price is only one part of a budget order. This guide helps you compare current records, check available QC material, choose a sensible size, and estimate the delivered cost before you commit.</p>
-<h3>Why use an Oopbuy budget spreadsheet?</h3>
-<p>This independent directory is designed to reduce the friction of searching across Weidian, Taobao, 1688, and similar marketplaces. Category shortcuts, USD price labels, and available warehouse QC photos can help you reach a current external record faster. Always confirm the latest price, link status, measurements, and shipping terms on the destination page.</p>
-<h3>Five steps for a lower-cost order</h3>
-<ol>
-<li><strong>Claim the new-user offer.</strong> Open the destination through the CTA above and review the current account and shipping promotions before ordering.</li>
-<li><strong>Check QC photos.</strong> Review available warehouse images and look at stitching, materials, labels, color, and visible defects rather than relying only on a thumbnail.</li>
-<li><strong>Measure before choosing a size.</strong> Compare the product page's chest, length, shoulder, waist, or insole measurements with a garment or shoe that already fits you.</li>
-<li><strong>Reduce avoidable shipping volume.</strong> Where the destination offers it, consider removing shoe boxes, using vacuum packaging for suitable garments, or requesting a parcel rehearsal so the estimated freight is clearer.</li>
-<li><strong>Compare delivery options.</strong> Select a route that fits your destination, delivery time, tax treatment, and tracking needs. Confirm the final shipping charge, duties, and carrier terms before payment.</li>
-</ol>
-<h3>Frequently asked questions</h3>
-<p><strong>How often are the links reviewed?</strong><br />The directory is intended to be reviewed weekly so inactive links can be removed and useful budget categories can be refreshed. External price, stock, image, and shipping information can change at any time.</p>
-<p><strong>Does a low item price equal a low final cost?</strong><br />Not necessarily. International shipping, packaging, taxes, exchange rates, service fees, and minimum charges can change the delivered total. Compare the complete estimate rather than the item price alone.</p>
-<p><strong>Does this site sell the listed products?</strong><br />No. Oopbuy Spreadsheet Budget is an independent discovery and navigation resource. It does not process orders, payments, warehouse inspections, shipping, refunds, or after-sales support.</p>
-</section>
-
-<section class="content-section transparency-section">
-<p class="section-label">TRANSPARENCY</p>
-<h2>Independent directory disclaimer</h2>
-<p>Oopbuy Spreadsheet Budget is an independent data and navigation tool. It does not sell physical products, process payments, handle orders, operate warehouses, arrange shipping, or provide refunds or after-sales support. Links lead to third-party destinations. Prices, availability, images, sizing, shipping charges, taxes, and policies may change; verify current details on the destination page before making a decision.</p>
-<p>Brand names and product images, where shown by external destinations, belong to their respective owners. This site does not claim official authorization, authenticity, quality assurance, or a purchasing guarantee. Commercial or affiliate links, if used, must be disclosed and marked with <code>rel="sponsored"</code>.</p>
-</section>
-
-<section class="oopbuy-note">
-<img src="/favicon.png" alt="Oopbuy Spreadsheet Budget logo" />
-<p>Oopbuy Spreadsheet Budget is an independent directory. External data belongs to its respective destination pages.</p>
-</section>
-<footer class="site-footer" aria-label="Oopbuy Spreadsheet Budget footer"><div class="footer-primary"><div class="footer-brand"><strong>Oopbuy Spreadsheet Budget</strong><p>Budget discovery routes for affordable categories, seasonal filters, and QC references.</p><a class="footer-cta" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy" rel="nofollow">Browse Oopbuy Finds →</a></div><div class="footer-column"><h2>Budget filters</h2><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-10" rel="nofollow">Under $10</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-20" rel="nofollow">Under $20</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=sneakers&amp;price=under-20" rel="nofollow">Budget Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=hoodies&amp;season=winter" rel="nofollow">Winter Hoodies</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=tees&amp;season=summer" rel="nofollow">Summer Tees</a></div><div class="footer-column"><h2>Browse &amp; help</h2><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy" rel="nofollow">All Finds</a><a href="#featured-brands">Brands</a><a href="#how-to-order">Order checks</a><a href="/privacy-policy/">Privacy Policy</a></div></div><div class="footer-brands"><h2>Oopbuy Spreadsheet brand routes</h2><div><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=nike" rel="nofollow">Nike</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=adidas" rel="nofollow">adidas</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=jordan" rel="nofollow">Jordan</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=moncler" rel="nofollow">Moncler</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=off-white" rel="nofollow">Off-White</a></div></div><div class="footer-disclaimer"><p><strong>Independent discovery resource.</strong> Oopbuy Spreadsheet Budget does not sell goods or process payments, orders, warehouse inspections, shipping, refunds, or after-sales support.</p><p><strong>Check the full cost.</strong> Item prices, QC availability, shipping, taxes, fees, and policies can change on the external destination.</p></div><div class="footer-bottom"><span>© 2026 Oopbuy Spreadsheet Budget</span><a href="/privacy-policy/">Privacy &amp; data choices</a></div></footer>
+<section class="qc-disc"><p><b>Independent navigation site.</b> Oopbuy Spreadsheet with QC does not sell products and does not process payments, orders, warehouse inspection, shipping, refunds or after-sales support. QC photos are produced and hosted by the shopping platform, not by this site. A QC photo cannot prove authenticity, and this site makes no guarantee about any item. Links open a third-party directory with the Oopbuy platform selected. Policies, fees and deadlines change, so confirm them on the destination.</p></section>
+<footer class="qc-foot"><strong>Oopbuy Spreadsheet with QC</strong><nav><a href="/">Home</a><a href="/qc-guide/">QC Guide</a><a href="/qc-checklist/">Checklist</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy">All Finds</a><a href="/privacy-policy/">Privacy Policy</a></nav><span>© 2026</span></footer>
 </div>

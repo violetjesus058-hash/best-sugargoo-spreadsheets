@@ -1,7 +1,7 @@
 {
-  "name": "oopbuy-spreadsheet-budget",
+  "name": "oopbuyspreadsheet-withqc",
   "version": "1.0.0",
-  "description": "Oopbuy Spreadsheet budget data and navigation directory",
+  "description": "A practical guide to reading Oopbuy QC photos: what to check on clothing, sneakers, bags and watches, when to ask for more photos, plus category shortcuts to start shopping.",
   "type": "module",
   "scripts": {
     "dev": "vitepress dev",

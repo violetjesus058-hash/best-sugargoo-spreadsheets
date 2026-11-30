@@ -52,6 +52,17 @@ head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://sch
 <details><summary>Why does colour look different in QC photos?</summary><p>Warehouse lighting and camera settings differ from studio shots. Compare shade carefully, but do not expect an exact match.</p></details>
 <details><summary>Does this site take the QC photos?</summary><p>No. The platform's warehouse takes them. This site only explains how to read them.</p></details>
 </section>
+<section class="gd-comm gd gd-term" id="community">
+<h2>Community and support</h2>
+<p>Looking for a specific product, or need a hand after you have ordered? Join our Discord community and ask.</p>
+<div class="gd-cards">
+<div><b>Find a product</b><span>Tell us what you are after, with a budget and size, and get pointers to the right category or filter.</span></div>
+<div><b>After-sales questions</b><span>Talk through a QC photo, an exchange, a delayed parcel or a customs notice with people who have been through it.</span></div>
+<div><b>Shipping and cost</b><span>Ask how weight, lines and consolidation work before you pay for international shipping.</span></div>
+</div>
+<p class="gd-cta"><a class="gd-btn" href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Join the Discord community ↗</a></p>
+<p class="gd-small">The Discord is a community space. We cannot see your orders, issue refunds or speak for any shopping agent. For an order-specific issue, contact the platform's own support first, and never post passwords, payment details or your full address.</p>
+</section>
 <section class="gd-teaser gd gd-term" id="how-it-works">
 <h2>How a shopping agent works</h2>
 <p>QC is only one stage of the journey. This is the whole route, with the QC step in the middle.</p>
@@ -60,5 +71,5 @@ head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://sch
 </section>
 
 <section class="qc-disc"><p><b>Independent navigation site.</b> Oopbuy Spreadsheet with QC does not sell products and does not process payments, orders, warehouse inspection, shipping, refunds or after-sales support. QC photos are produced and hosted by the shopping platform, not by this site. A QC photo cannot prove authenticity, and this site makes no guarantee about any item. Links open a third-party directory with the Oopbuy platform selected. Policies, fees and deadlines change, so confirm them on the destination.</p></section>
-<footer class="qc-foot"><strong>Oopbuy Spreadsheet with QC</strong><nav><a href="/">Home</a><a href="/qc-guide">QC Guide</a><a href="/qc-checklist">Checklist</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">All Finds</a><a href="/guide">Beginner Guide</a><a href="/privacy-policy">Privacy Policy</a></nav><span>© 2026</span></footer>
+<footer class="qc-foot"><strong>Oopbuy Spreadsheet with QC</strong><nav><a href="/">Home</a><a href="/qc-guide">QC Guide</a><a href="/qc-checklist">Checklist</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">All Finds</a><a href="/guide">Beginner Guide</a><a href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Discord</a><a href="/privacy-policy">Privacy Policy</a></nav><span>© 2026</span></footer>
 </div>

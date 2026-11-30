@@ -1,6 +1,7 @@
 ---
-title: Oopbuy Spreadsheet with QC Privacy Policy
-description: Privacy Policy for Oopbuy Spreadsheet with QC, an independent navigation site.
+title: "Privacy Policy | Oopbuy Spreadsheet with QC"
+description: "Privacy Policy for Oopbuy Spreadsheet with QC, an independent navigation site."
+aside: false
 ---
 # Privacy Policy
 

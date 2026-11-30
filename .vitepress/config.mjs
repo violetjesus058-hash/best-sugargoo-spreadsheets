@@ -1,36 +1,59 @@
 import { defineConfig } from 'vitepress'
 const hostname = 'https://oopbuyspreadsheet-withqc.com'
+const siteName = "Oopbuy Spreadsheet with QC"
 const siteTitle = "Oopbuy Spreadsheet with QC | How to Read QC Photos Before You Pay"
 const siteDescription = "A practical guide to reading Oopbuy QC photos: what to check on clothing, sneakers, bags and watches, when to ask for more photos, plus category shortcuts to start shopping."
+
+// Canonical policy: root is "/", every other page has NO trailing slash
+// (matches cleanUrls output, sitemap entries and Cloudflare Pages serving).
+function pagePath(relativePath) {
+  let p = relativePath
+  if (p.endsWith('index.md')) p = p.slice(0, -8)
+  else if (p.endsWith('.md')) p = p.slice(0, -3)
+  if (p.endsWith('/')) p = p.slice(0, -1)
+  return p ? '/' + p : '/'
+}
+
 export default defineConfig({
   title: siteTitle,
+  titleTemplate: false,
   description: siteDescription,
   lang: 'en-US',
-  cleanUrls: 'with-subfolders',
+  cleanUrls: true,
+  srcExclude: ['README.md'],
   head: [
     ['link', { rel: 'icon', type: 'image/png', href: '/favicon.png' }],
     ['link', { rel: 'apple-touch-icon', href: '/favicon.png' }],
     ['meta', { name: 'theme-color', content: '#3fb950' }],
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:title', content: siteTitle }],
-    ['meta', { property: 'og:description', content: siteDescription }],
-    ['meta', { property: 'og:url', content: hostname }],
+    ['meta', { property: 'og:site_name', content: siteName }],
     ['meta', { property: 'og:image', content: `${hostname}/favicon.png` }],
     ['meta', { name: 'twitter:card', content: 'summary' }],
-    ['meta', { name: 'twitter:title', content: siteTitle }],
-    ['meta', { name: 'twitter:description', content: siteDescription }],
   ],
+  transformHead({ pageData, title, description }) {
+    if (pageData.isNotFound || pageData.relativePath === '404.md') return []
+    const url = hostname + pagePath(pageData.relativePath)
+    const desc = pageData.frontmatter.description || description || siteDescription
+    return [
+      ['link', { rel: 'canonical', href: url }],
+      ['meta', { property: 'og:title', content: title }],
+      ['meta', { property: 'og:description', content: desc }],
+      ['meta', { property: 'og:url', content: url }],
+      ['meta', { name: 'twitter:title', content: title }],
+      ['meta', { name: 'twitter:description', content: desc }],
+    ]
+  },
   themeConfig: {
-    logo: '/favicon.png',
-    siteTitle: "Oopbuy Spreadsheet with QC",
+    logo: { src: '/favicon.png', alt: "Oopbuy Spreadsheet with QC logo" },
+    siteTitle: siteName,
     nav: [
       { text: "Home", link: "/" },
-      { text: "QC Guide", link: "/qc-guide/" },
-      { text: "Checklist", link: "/qc-checklist/" },
-      { text: "Sneakers", link: "https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=sneakers" },
-      { text: "Hoodies", link: "https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=hoodies" },
-      { text: "All Finds", link: "https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy" },
-      { text: "Privacy", link: "/privacy-policy/" }
+      { text: "QC Guide", link: "/qc-guide" },
+      { text: "Checklist", link: "/qc-checklist" },
+      { text: "Sneakers", link: "https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=sneakers&utm_source=oopbuy_qc&utm_medium=referral&utm_campaign=nav", target: '_blank', rel: 'nofollow sponsored noopener noreferrer' },
+      { text: "Hoodies", link: "https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=hoodies&utm_source=oopbuy_qc&utm_medium=referral&utm_campaign=nav", target: '_blank', rel: 'nofollow sponsored noopener noreferrer' },
+      { text: "All Finds", link: "https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&utm_source=oopbuy_qc&utm_medium=referral&utm_campaign=nav", target: '_blank', rel: 'nofollow sponsored noopener noreferrer' },
+      { text: "Privacy", link: "/privacy-policy" }
     ],
     sidebar: false,
     outline: false,

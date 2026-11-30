@@ -53,6 +53,7 @@ export default defineConfig({
       { text: "Sneakers", link: "https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=sneakers&utm_source=oopbuy_qc&utm_medium=referral&utm_campaign=nav", target: '_blank', rel: 'nofollow sponsored noopener noreferrer' },
       { text: "Hoodies", link: "https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=hoodies&utm_source=oopbuy_qc&utm_medium=referral&utm_campaign=nav", target: '_blank', rel: 'nofollow sponsored noopener noreferrer' },
       { text: "All Finds", link: "https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&utm_source=oopbuy_qc&utm_medium=referral&utm_campaign=nav", target: '_blank', rel: 'nofollow sponsored noopener noreferrer' },
+      { text: "Guide", link: "/guide" },
       { text: "Privacy", link: "/privacy-policy" }
     ],
     sidebar: false,

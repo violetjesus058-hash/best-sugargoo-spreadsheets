@@ -7,7 +7,7 @@ head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://sch
 <div class="qc-page">
 <header class="qc-hero">
 <p class="qc-mono">$ oopbuy --inspect --before-pay</p>
-<h1>Read the QC photo.<br/><span>Then</span> decide.</h1>
+<h1>Oopbuy Spreadsheet with QC: read the QC photo, <span>then</span> decide</h1>
 <p class="qc-lead">A QC photo is your last chance to catch a problem before international shipping. This site teaches you what to look at, in what order, and what to ask for, then points you to Oopbuy shortcuts by category.</p>
 <div class="qc-cta"><a class="qc-btn" href="/qc-guide">Read the QC guide →</a><a class="qc-btn ghost" href="/qc-checklist">Open the checklist</a></div>
 </header>

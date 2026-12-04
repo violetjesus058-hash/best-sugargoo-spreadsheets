@@ -1,3 +1,4 @@
-import DefaultTheme from 'vitepress/theme'
-import './custom.css'
-export default DefaultTheme
+import Layout from './Layout.vue';
+import './custom.css';
+
+export default { Layout };

@@ -1,11 +1,40 @@
-# Oopbuy Spreadsheet with QC
+# Best Sugargoo Spreadsheets
 
-Oopbuy spreadsheet with a QC photo guide for 2027: what to check on clothing, sneakers, bags and watches, a printable checklist and category shortcuts to start shopping.
+An independent, English-language everyday wardrobe discovery guide. Butter-yellow and pale-pink lifestyle design, useful collection routes, a category/budget/season link builder, a browser-only manual budget planner, four long-form shopping guides, and a Discord community entrance. Not a store or an official Sugargoo website.
 
-Independent navigation site. It does not sell products or process orders or payments. All filter links follow the ProductSite filter URL spec (`https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&...`).
+## Develop and build
+
+Use Node.js 22 and pnpm 10.15.1.
 
 ```bash
-pnpm install
-pnpm run dev    # local preview
-pnpm run build  # output: .vitepress/dist
+corepack enable
+corepack prepare pnpm@10.15.1 --activate
+pnpm install --frozen-lockfile
+pnpm run dev --host 0.0.0.0 --port 3000
+pnpm run build
+pnpm run check
 ```
+
+VitePress generates complete static HTML into `.vitepress/dist`. There is no server, database, account flow, payment flow or backend required. Fonts and page images are self-hosted in `public/`.
+
+## Cloudflare Pages
+
+Connect this public repository, choose the `main` production branch, set the build command to `pnpm run build` and the output directory to `.vitepress/dist`. Use Node.js 22 and pnpm 10.15.1 in the build environment. The included lockfile must be kept in sync with `package.json`.
+
+The intended canonical origin is `https://best-sugargoo-spreadsheets.com`, based on the site-owner domain convention. Configure that domain in your hosting account before public indexing. If deploying under another permanent origin, update the domain in `.vitepress/theme/site-data.js` and `public/robots.txt`, then rebuild. Canonicals and sitemap entries use clean paths without a trailing slash except `/`. Connecting or publishing a Cloudflare project is not performed by this repository.
+
+## Content and interaction
+
+Routes: `/`, `/capsule-wardrobe`, `/size-and-fit`, `/shipping-budget`, `/guide`, `/about`, `/privacy-policy`. `public/manus-routes.json` mirrors the public route list. Unknown routes use the generated `404.html`, which contains `noindex` metadata. Configure the host to preserve actual 404 responses.
+
+`Finder.vue` builds a real catalog URL with supported category, item budget and season filters. `BudgetPlanner.vue` adds four manual USD entries, rejects missing/negative/non-finite/out-of-range values, and clearly labels the figures as an example rather than a live quote. Neither tool sends its entries to a backend or persists them. Native details elements provide accessible FAQ and mobile navigation. No product search or QC verifier is simulated.
+
+Every ProductSite link uses `view=styles`, `platform=sugargoo`, `utm_source=best_sugargoo_spreadsheets`, `utm_medium=referral` and section campaigns, plus `target="_blank" rel="nofollow sponsored noopener noreferrer"`. Platform selection changes buying links, not the catalog inventory. Prices, stock, restrictions, photos and policies can change.
+
+## Editorial and assets
+
+Catalog images are labeled as category illustrations, not QC evidence, purchase endorsements or direct links to pictured items. Source records are in `scripts/asset-sources.json`. Wardrobe art and the hanger/spark symbol are original generated illustrations. Manrope is self-hosted under its bundled SIL Open Font License. Brand marks visible in catalog photos belong to their respective owners and imply no affiliation or authenticity.
+
+The source includes no custom analytics tag, advertising pixel, unsupported coupon amount, fabricated inventory count, daily-update promise or guaranteed shipping/return claim. Hosting-platform analytics can be configured separately. The share-image design is deferred; Open Graph currently uses the site icon as a minimal fallback.
+
+`pnpm run check` audits built static metadata, schema, internal and outbound links, resources and direct interaction logic without a browser. GitHub Actions builds and runs these checks on pushes and pull requests.

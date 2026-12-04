@@ -1,0 +1,32 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Best Sugargoo Spreadsheets"
+    },
+    {
+      "path": "/capsule-wardrobe",
+      "title": "The wardrobe edit"
+    },
+    {
+      "path": "/size-and-fit",
+      "title": "Sizing and QC"
+    },
+    {
+      "path": "/shipping-budget",
+      "title": "Shipping budget"
+    },
+    {
+      "path": "/guide",
+      "title": "Beginner guide"
+    },
+    {
+      "path": "/about",
+      "title": "About"
+    },
+    {
+      "path": "/privacy-policy",
+      "title": "Privacy policy"
+    }
+  ]
+}

@@ -56,13 +56,15 @@
     ]
   },
   {
-    "file": "/images/wardrobe-illustration.webp",
-    "source": "Original generated concept illustration, 2026-12-04",
-    "role": "Decorative wardrobe idea, not specific merchandise or QC"
+    "file": "/images/everyday-neutral.webp",
+    "source": "Original generated gender-neutral wardrobe concept, 2026-12-04",
+    "generationPath": "/manus-storage/public/async-images/8mWEKSWaA4dbmhiO9j7rvf/image-1.webp",
+    "role": "Decorative everyday style concept for men and women, not specific merchandise or QC"
   },
   {
     "file": "/images/brand-mark.png",
-    "source": "Original generated hanger and sparkle symbol, 2026-12-04",
-    "role": "Site identity"
+    "source": "Original generated graphite and stone catalog-card symbol, 2026-12-04",
+    "generationPath": "/manus-storage/public/async-images/8mWEKSWaA4dbmhiO9j7rvf/image-2.webp",
+    "role": "Site identity and source for favicon variants"
   }
 ]

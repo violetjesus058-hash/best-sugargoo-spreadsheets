@@ -17,7 +17,7 @@ export default defineConfig({
     ['link', { rel: 'icon', type: 'image/png', href: '/favicon.png' }],
     ['link', { rel: 'apple-touch-icon', href: '/favicon.png' }],
     ['link', { rel: 'preload', href: '/fonts/manrope-400.ttf', as: 'font', type: 'font/ttf', crossorigin: '' }],
-    ['meta', { name: 'theme-color', content: '#F8E79A' }],
+    ['meta', { name: 'theme-color', content: '#EAE9E3' }],
     ['meta', { name: 'keywords', content: 'Best Sugargoo Spreadsheets, Sugargoo finds, everyday wardrobe, QC guide, shipping budget' }],
     ['meta', { property: 'og:site_name', content: siteName }],
     ['meta', { property: 'og:image', content: domain + '/favicon.png' }],

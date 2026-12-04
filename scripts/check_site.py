@@ -200,3 +200,27 @@ for p in DIST.glob('*.html'):
 assert not (DIST / 'README.html').exists()
 assert not (DIST / 'qc-guide.html').exists()
 print('Product-first sections, four substantive guides, four single step numbers and calculator initial state: PASS')
+
+for route in ROUTES:
+    source = route_file(route).read_text()
+    footers = re.findall(r'<footer class="directory-footer">(.*?)</footer>', source, re.S)
+    assert len(footers) == 1, (route, 'shared footer missing or duplicated')
+    footer = Page(footers[0])
+    for required in ['footer-categories-title', 'footer-browse-title', 'footer-help-title', 'footer-brands-title', 'footer-brands']:
+        assert required in footer.ids, (route, required)
+    sections = {}
+    for link in footer.links:
+        query = parse_qs(urlsplit(link.get('href', '')).query)
+        if 'utm_campaign' in query:
+            sections.setdefault(query['utm_campaign'][0], []).append(query)
+    assert set(sections) == {'footer_cta', 'footer_category', 'footer_browse', 'footer_brand'}, (route, 'footer campaigns')
+    assert len(sections['footer_category']) == 10, (route, 'footer categories')
+    assert len(sections['footer_brand']) == 24, (route, 'footer brands')
+    brands = [query['brand'][0] for query in sections['footer_brand']]
+    assert len(brands) == len(set(brands)), (route, 'duplicate brand')
+    assert "arc'teryx" in brands and 'stüssy' in brands, (route, 'special-character brand')
+    assert 'brand=arc%27teryx' in footers[0], (route, 'apostrophe encoding')
+    for disclosure in ['Who runs this site?', 'Independence.', 'Not a store.', 'Referral disclosure.', 'External content.']:
+        assert disclosure in footers[0], (route, 'missing disclosure', disclosure)
+    assert not re.search(r'Sign up|working links|no dead links|updated daily|six months|6 months', footers[0], re.I), (route, 'unsupported footer claim')
+print('Shared reference footer: 7 routes, 10 categories, 24 brands, encoded filters and disclosures: PASS')

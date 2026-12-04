@@ -1,6 +1,6 @@
 # Best Sugargoo Spreadsheets
 
-An independent, English-language everyday wardrobe discovery guide. Butter-yellow and pale-pink lifestyle design, useful collection routes, a category/budget/season link builder, a browser-only manual budget planner, four long-form shopping guides, and a Discord community entrance. Not a store or an official Sugargoo website.
+An independent, English-language everyday wardrobe discovery guide for men and women. Graphite, warm stone and muted-denim editorial design, useful collection routes, a category/budget/season link builder, a browser-only manual budget planner, four long-form shopping guides, and a Discord community entrance. Not a store or an official Sugargoo website.
 
 ## Develop and build
 
@@ -31,9 +31,11 @@ Routes: `/`, `/capsule-wardrobe`, `/size-and-fit`, `/shipping-budget`, `/guide`,
 
 Every ProductSite link uses `view=styles`, `platform=sugargoo`, `utm_source=best_sugargoo_spreadsheets`, `utm_medium=referral` and section campaigns, plus `target="_blank" rel="nofollow sponsored noopener noreferrer"`. Platform selection changes buying links, not the catalog inventory. Prices, stock, restrictions, photos and policies can change.
 
+`SiteFooter.vue` is shared across every route. The near-black directory footer contains a site introduction and catalog CTA, supported category navigation, Browse and Help groups, a six-column brand index on wide screens, two-column independence/referral/external-content disclosures, and copyright/legal links. Mobile stacks the large groups and uses two columns for brands. Footer campaigns are `footer_cta`, `footer_category`, `footer_browse` and `footer_brand`. No agent signup destination or coupon is invented.
+
 ## Editorial and assets
 
-Catalog images are labeled as category illustrations, not QC evidence, purchase endorsements or direct links to pictured items. Source records are in `scripts/asset-sources.json`. Wardrobe art and the hanger/spark symbol are original generated illustrations. Manrope is self-hosted under its bundled SIL Open Font License. Brand marks visible in catalog photos belong to their respective owners and imply no affiliation or authenticity.
+Catalog images are labeled as category illustrations, not QC evidence, purchase endorsements or direct links to pictured items. Source records are in `scripts/asset-sources.json`. The neutral everyday wardrobe concept and geometric catalog-card symbol are original generated illustrations. Categories are shared browsing routes, not gender filters: users must check each listing's cut and measurements. Manrope is self-hosted under its bundled SIL Open Font License. Brand names in navigation and marks visible in catalog photos belong to their respective owners and imply no affiliation or authenticity.
 
 The source includes no custom analytics tag, advertising pixel, unsupported coupon amount, fabricated inventory count, daily-update promise or guaranteed shipping/return claim. Hosting-platform analytics can be configured separately. The share-image design is deferred; Open Graph currently uses the site icon as a minimal fallback.
 
